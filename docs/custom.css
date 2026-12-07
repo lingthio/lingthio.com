@@ -1,4 +1,4 @@
-/* Reduce ALL spacing (from 1rem) -- horizontal and vertical */
+/* Reduce ALL spacing (from 1rem to 0.5rem) -- horizontal and vertical */
 :root {
     --spacing: 0.5rem;
 }
@@ -18,6 +18,11 @@ h1,
 h2 {
     margin-top: 0.5rem;
     margin-bottom: 0.25rem;
+}
+
+/* Reduce spacing between paragraph and subsequent bullet list */
+p:has(+ ul) {
+  margin-bottom: 0;
 }
 
 /* Reduce top/bottom margin of articles */
