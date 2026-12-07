@@ -22,7 +22,7 @@ h2 {
 
 /* Reduce spacing between paragraph and subsequent bullet list */
 p:has(+ ul) {
-  margin-bottom: 0;
+  margin-bottom: 0.2rem;
 }
 
 /* Reduce top/bottom margin of articles */
